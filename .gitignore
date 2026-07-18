@@ -1,0 +1,5 @@
+# 发布辅助脚本（含敏感信息，不要提交）
+publish.sh
+发布命令.txt
+*.token
+*_token*
